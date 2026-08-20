@@ -1,0 +1,16 @@
+{
+  "name": "vakratunda-mandal-sms-backend",
+  "version": "1.0.0",
+  "description": "Backend that securely sends MSG91 thank-you SMS for Vakratunda Ganesh Mandal donations",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5"
+  }
+}
